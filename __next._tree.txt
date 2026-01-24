@@ -17,4 +17,4 @@
 :HL["/air-jordan-4-military-black.jpg","image"]
 :HL["/black-cargo-pants-techwear-urban.jpg","image"]
 :HL["/ipad-air-m2-product.jpg","image"]
-0:{"buildId":"nqrBSvSSEWqt5o4wNsaiR","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"EOZ6FF9rbXwaLmTbUSnAB","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
