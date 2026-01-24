@@ -12,7 +12,7 @@ export function Navigation() {
           {/* Logo */}
           <div className="flex items-center gap-3">
             <Image
-              src="/images/logo.jpg"
+              src="/FIVE-ZERO/images/logo.jpg"
               alt="FIVE ZERO"
               width={50}
               height={50}

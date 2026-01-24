@@ -11,7 +11,7 @@ export function Categories() {
           <a href="#sneakers" className="group relative h-[400px] md:h-[500px] rounded-lg overflow-hidden">
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-10" />
             <img
-              src="/nike-jordan-sneakers-collection-display.jpg"
+              src="/FIVE-ZERO/nike-jordan-sneakers-collection-display.jpg"
               alt="Sneakers Lab"
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
             />
@@ -28,7 +28,7 @@ export function Categories() {
           <a href="#streetwear" className="group relative h-[400px] md:h-[500px] rounded-lg overflow-hidden">
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-10" />
             <img
-              src="/streetwear-clothing-supreme-stussy-urban.jpg"
+              src="/FIVE-ZERO/streetwear-clothing-supreme-stussy-urban.jpg"
               alt="Streetwear"
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
             />
@@ -45,7 +45,7 @@ export function Categories() {
           <a href="#apple" className="group relative h-[400px] md:h-[500px] rounded-lg overflow-hidden">
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-10" />
             <img
-              src="/apple-iphone-airpods-watch-technology.jpg"
+              src="/FIVE-ZERO/apple-iphone-airpods-watch-technology.jpg"
               alt="Apple Zone"
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
             />

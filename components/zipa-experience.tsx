@@ -57,7 +57,7 @@ export function ZipaExperience() {
 
           <div className="relative h-[400px] lg:h-[600px] rounded-lg overflow-hidden">
             <img
-              src="/placeholder.svg?height=800&width=800"
+              src="/FIVE-ZERO/placeholder.svg?height=800&width=800"
               alt="FIVE ZERO Store"
               className="w-full h-full object-cover"
             />

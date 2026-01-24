@@ -6,7 +6,7 @@ export function Hero() {
     <section className="relative w-full h-[85vh] md:h-[90vh] overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/50 to-black/80 z-10" />
-      <img src="/urban-streetwear-style-nike-jordans-modern-city.jpg" alt="Hero" className="absolute inset-0 w-full h-full object-cover" />
+      <img src="/FIVE-ZERO/urban-streetwear-style-nike-jordans-modern-city.jpg" alt="Hero" className="absolute inset-0 w-full h-full object-cover" />
 
       {/* Content */}
       <div className="relative z-20 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
