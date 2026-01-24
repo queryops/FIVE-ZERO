@@ -1,6 +1,71 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:is(.dark *));
+@layer base {
+  :root {
+    /* FIVE ZERO Brand Colors: Black, White, Volt Green */
+    --background: oklch(0.11 0 0); /* Deep Black */
+    --foreground: oklch(1 0 0); /* Pure White */
+    --card: oklch(0.15 0 0); /* Slightly lighter black for cards */
+    --card-foreground: oklch(1 0 0);
+    --popover: oklch(0.15 0 0);
+    --popover-foreground: oklch(1 0 0);
+    --primary: oklch(0.92 0.23 127); /* Electric Volt Green #CEFF00 */
+    --primary-foreground: oklch(0.11 0 0); /* Black text on volt */
+    --secondary: oklch(0.25 0 0); /* Dark gray */
+    --secondary-foreground: oklch(1 0 0);
+    --muted: oklch(0.3 0 0);
+    --muted-foreground: oklch(0.7 0 0);
+    --accent: oklch(0.92 0.23 127); /* Volt Green accent */
+    --accent-foreground: oklch(0.11 0 0);
+    --destructive: oklch(0.577 0.245 25.3);
+    --destructive-foreground: oklch(1 0 0);
+    --border: oklch(0.2 0 0);
+    --input: oklch(0.2 0 0);
+    --ring: oklch(0.92 0.23 127);
+    --chart-1: oklch(0.92 0.23 127);
+    --chart-2: oklch(0.7 0.2 127);
+    --chart-3: oklch(0.5 0.2 127);
+    --chart-4: oklch(0.3 0.2 127);
+    --chart-5: oklch(0.1 0.2 127);
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: oklch(0.11 0 0);
+    --foreground: oklch(1 0 0);
+    --card: oklch(0.15 0 0);
+    --card-foreground: oklch(1 0 0);
+    --popover: oklch(0.15 0 0);
+    --popover-foreground: oklch(1 0 0);
+    --primary: oklch(0.92 0.23 127);
+    --primary-foreground: oklch(0.11 0 0);
+    --secondary: oklch(0.25 0 0);
+    --secondary-foreground: oklch(1 0 0);
+    --muted: oklch(0.3 0 0);
+    --muted-foreground: oklch(0.7 0 0);
+    --accent: oklch(0.92 0.23 127);
+    --accent-foreground: oklch(0.11 0 0);
+    --destructive: oklch(0.577 0.245 25.3);
+    --destructive-foreground: oklch(1 0 0);
+    --border: oklch(0.2 0 0);
+    --input: oklch(0.2 0 0);
+    --ring: oklch(0.92 0.23 127);
+    --chart-1: oklch(0.92 0.23 127);
+    --chart-2: oklch(0.7 0.2 127);
+    --chart-3: oklch(0.5 0.2 127);
+    --chart-4: oklch(0.3 0.2 127);
+    --chart-5: oklch(0.1 0.2 127);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
 
 :root {
   /* FIVE ZERO Brand Colors: Black, White, Volt Green */
